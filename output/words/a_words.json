@@ -1,0 +1,1797 @@
+[
+  {
+    "word": "a",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "abandon",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "word": "ability",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "able",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "abolish",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "abortion",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "about",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "above",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "abroad",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "absence",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "absent",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "absolute",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "absolutely",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "absorb",
+    "level": "B1",
+    "category": "science"
+  },
+  {
+    "word": "abstract",
+    "level": "C1",
+    "category": "science"
+  },
+  {
+    "word": "absurd",
+    "level": "C1",
+    "category": "daily"
+  },
+  {
+    "word": "abundance",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "abuse",
+    "level": "B1",
+    "category": "health"
+  },
+  {
+    "word": "academic",
+    "level": "B2",
+    "category": "education"
+  },
+  {
+    "word": "academy",
+    "level": "B2",
+    "category": "education"
+  },
+  {
+    "word": "accelerate",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accent",
+    "level": "B1",
+    "category": "culture"
+  },
+  {
+    "word": "accept",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "acceptable",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "acceptance",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "access",
+    "level": "A2",
+    "category": "technology"
+  },
+  {
+    "word": "accessible",
+    "level": "B2",
+    "category": "technology"
+  },
+  {
+    "word": "accident",
+    "level": "A2",
+    "category": "health"
+  },
+  {
+    "word": "accidentally",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "accommodate",
+    "level": "B2",
+    "category": "travel"
+  },
+  {
+    "word": "accommodation",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "accompany",
+    "level": "B2",
+    "category": "travel"
+  },
+  {
+    "word": "accomplish",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "accomplishment",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "accordance",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "accordingly",
+    "level": "B1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "account",
+    "level": "B1",
+    "category": "business"
+  },
+  {
+    "word": "accountability",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "accountable",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "accountant",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "accounting",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "accumulate",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accumulation",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accuracy",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accurate",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accurately",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "accusation",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "accuse",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "the accused",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "achieve",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "achievement",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "acid",
+    "level": "B1",
+    "category": "science"
+  },
+  {
+    "word": "acknowledge",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "acquire",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "acquisition",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "acre",
+    "level": "B1",
+    "category": "nature"
+  },
+  {
+    "word": "across",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "act",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "action",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "activate",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "activation",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "active",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "activist",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "activity",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "actor",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "actress",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "actual",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "actually",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "acute",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "ad",
+    "level": "B1",
+    "category": "culture"
+  },
+  {
+    "word": "adapt",
+    "level": "A2",
+    "category": "science"
+  },
+  {
+    "word": "adaptation",
+    "level": "B1",
+    "category": "science"
+  },
+  {
+    "word": "add",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "addiction",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "addition",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "additional",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "additionally",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "address",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "adequate",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "adequately",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "adhere",
+    "level": "C1",
+    "category": "daily"
+  },
+  {
+    "word": "adjacent",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "adjust",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "word": "adjustment",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "administer",
+    "level": "B2",
+    "category": "work"
+  },
+  {
+    "word": "administration",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "administrative",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "administrator",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "admire",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "admission",
+    "level": "A2",
+    "category": "education"
+  },
+  {
+    "word": "admit",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "adolescent",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "adopt",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "adoption",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "adult",
+    "level": "A1",
+    "category": "health"
+  },
+  {
+    "word": "advance",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "word": "advanced",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "advantage",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "adventure",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "adverse",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "advertise",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "advertisement",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "advertising",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "advice",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "advise",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "advocate",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "aesthetic",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "word": "affair",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "affect",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "affection",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "afford",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "affordable",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "afraid",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "after",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "aftermath",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "afternoon",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "afterwards",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "again",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "against",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "age",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "aged",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "word": "agency",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "agenda",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "agent",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "aggression",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "aggressive",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "ago",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "agree",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "agreement",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "agricultural",
+    "level": "B2",
+    "category": "environment"
+  },
+  {
+    "word": "agriculture",
+    "level": "B2",
+    "category": "environment"
+  },
+  {
+    "word": "ah",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "ahead",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "aid",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "word": "aide",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "AIDS",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "aim",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "air",
+    "level": "A1",
+    "category": "environment"
+  },
+  {
+    "word": "aircraft",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "airline",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "airport",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "word": "alarm",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "albeit",
+    "level": "C1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "album",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "alcohol",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "word": "alcoholic",
+    "level": "B1",
+    "category": "food"
+  },
+  {
+    "word": "alert",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "alien",
+    "level": "B2",
+    "category": "nature"
+  },
+  {
+    "word": "align",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "alignment",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "alike",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "alive",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "all",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "allegation",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "allege",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "allegedly",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "alliance",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "allocate",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "allocation",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "allow",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "allowance",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "ally",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "almost",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "alone",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "along",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "alongside",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "already",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "also",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "alter",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "alternative",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "although",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "altogether",
+    "level": "B2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "aluminium",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "always",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "amateur",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "amazed",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "amazing",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "ambassador",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "ambition",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "ambitious",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "ambulance",
+    "level": "A2",
+    "category": "health"
+  },
+  {
+    "word": "amend",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "amendment",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "amid",
+    "level": "B2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "among",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "amount",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "amusing",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "analogy",
+    "level": "C1",
+    "category": "science"
+  },
+  {
+    "word": "analyse",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "analysis",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "analyst",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "ancestor",
+    "level": "B2",
+    "category": "family"
+  },
+  {
+    "word": "anchor",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "ancient",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "and",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "angel",
+    "level": "B1",
+    "category": "people"
+  },
+  {
+    "word": "anger",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "angle",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "angrily",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "angry",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "animal",
+    "level": "A1",
+    "category": "nature"
+  },
+  {
+    "word": "animation",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "ankle",
+    "level": "A2",
+    "category": "health"
+  },
+  {
+    "word": "anniversary",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "announce",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "announcement",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "annoy",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "annoyed",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "annoying",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "annual",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "annually",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "anonymous",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "another",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "answer",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "anticipate",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "anxiety",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "anxious",
+    "level": "B2",
+    "category": "health"
+  },
+  {
+    "word": "any",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "anybody",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "anyone",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "anything",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "anyway",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "anywhere",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "apart",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "apartment",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "word": "apologize",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "apology",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "app",
+    "level": "A2",
+    "category": "technology"
+  },
+  {
+    "word": "apparatus",
+    "level": "C1",
+    "category": "science"
+  },
+  {
+    "word": "apparent",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "apparently",
+    "level": "B2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "appeal",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "appealing",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "appear",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appearance",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appetite",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "word": "applaud",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "apple",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "word": "applicable",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "applicant",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "application",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "apply",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appoint",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "appointment",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "word": "appreciate",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appreciation",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "approach",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appropriate",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "appropriately",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "approval",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "approve",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "approximately",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "April",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "arbitrary",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "word": "architect",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "architectural",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "architecture",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "archive",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "area",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "arena",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "arguably",
+    "level": "C1",
+    "category": "daily"
+  },
+  {
+    "word": "argue",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "argument",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "arise",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "arm",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "armed",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "word": "arms",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "army",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "word": "around",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "arrange",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "arrangement",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "array",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "arrest",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "arrival",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "arrive",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "word": "arrow",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "art",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "article",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "articulate",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "word": "artificial",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "artist",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "artistic",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "artwork",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "as",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "ash",
+    "level": "B1",
+    "category": "environment"
+  },
+  {
+    "word": "ashamed",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "aside",
+    "level": "A2",
+    "category": "uncategorized"
+  },
+  {
+    "word": "ask",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "asleep",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "aspect",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "aspiration",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "aspire",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "assassination",
+    "level": "C2",
+    "category": "society"
+  },
+  {
+    "word": "assault",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "assemble",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "assembly",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "assert",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "assertion",
+    "level": "C1",
+    "category": "daily"
+  },
+  {
+    "word": "assess",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "assessment",
+    "level": "B2",
+    "category": "education"
+  },
+  {
+    "word": "asset",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "assign",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "word": "assignment",
+    "level": "A2",
+    "category": "education"
+  },
+  {
+    "word": "assist",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "word": "assistance",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "word": "assistant",
+    "level": "A2",
+    "category": "people"
+  },
+  {
+    "word": "associate",
+    "level": "A2",
+    "category": "people"
+  },
+  {
+    "word": "associated",
+    "level": "B2",
+    "category": "people"
+  },
+  {
+    "word": "association",
+    "level": "B2",
+    "category": "people"
+  },
+  {
+    "word": "assume",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "assumption",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "assurance",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "assure",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "astonishing",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "asylum",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "word": "at",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "athlete",
+    "level": "B2",
+    "category": "sports"
+  },
+  {
+    "word": "atmosphere",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "atrocity",
+    "level": "C2",
+    "category": "society"
+  },
+  {
+    "word": "attach",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attachment",
+    "level": "A2",
+    "category": "home"
+  },
+  {
+    "word": "attack",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "word": "attain",
+    "level": "C1",
+    "category": "daily"
+  },
+  {
+    "word": "attempt",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attend",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "word": "attendance",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "word": "attention",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "attitude",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attorney",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "attract",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attraction",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attractive",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "attribute",
+    "level": "B2",
+    "category": "science"
+  },
+  {
+    "word": "auction",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "audience",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "audio",
+    "level": "A2",
+    "category": "culture"
+  },
+  {
+    "word": "audit",
+    "level": "B2",
+    "category": "business"
+  },
+  {
+    "word": "August",
+    "level": "B1",
+    "category": "culture"
+  },
+  {
+    "word": "aunt",
+    "level": "A1",
+    "category": "family"
+  },
+  {
+    "word": "authentic",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "word": "author",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "authority",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "authorize",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "word": "auto",
+    "level": "B2",
+    "category": "transport"
+  },
+  {
+    "word": "automatic",
+    "level": "A2",
+    "category": "science"
+  },
+  {
+    "word": "automatically",
+    "level": "A2",
+    "category": "science"
+  },
+  {
+    "word": "autonomy",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "word": "autumn",
+    "level": "A1",
+    "category": "nature"
+  },
+  {
+    "word": "availability",
+    "level": "A2",
+    "category": "business"
+  },
+  {
+    "word": "available",
+    "level": "A1",
+    "category": "business"
+  },
+  {
+    "word": "average",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "avoid",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "await",
+    "level": "B2",
+    "category": "daily"
+  },
+  {
+    "word": "award",
+    "level": "A1",
+    "category": "culture"
+  },
+  {
+    "word": "aware",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "awareness",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "word": "away",
+    "level": "A1",
+    "category": "uncategorized"
+  },
+  {
+    "word": "awful",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "word": "awkward",
+    "level": "A2",
+    "category": "daily"
+  }
+]

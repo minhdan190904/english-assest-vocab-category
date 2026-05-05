@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vocabulary Categories Viewer</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #111827;
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      background: #111827;
+      color: white;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .sidebar h1 {
+      font-size: 20px;
+      margin: 0 0 16px;
+    }
+
+    .category-btn {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      background: #1f2937;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    .category-btn:hover {
+      background: #374151;
+    }
+
+    .category-btn.active {
+      background: #2563eb;
+    }
+
+    .count {
+      opacity: 0.8;
+      font-size: 12px;
+    }
+
+    .main {
+      padding: 24px;
+      overflow-y: auto;
+    }
+
+    .topbar {
+      display: grid;
+      grid-template-columns: 1fr 140px 140px;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    input,
+    select {
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 14px;
+      background: white;
+    }
+
+    .stats {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      background: white;
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+      min-width: 150px;
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    .stat-card span {
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    .word-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .word-card {
+      background: white;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+    }
+
+    .word-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .word {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .badge {
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: #e5e7eb;
+      color: #374151;
+    }
+
+    .level {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+
+    .category {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .pos {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .audio-row {
+      margin: 10px 0;
+    }
+
+    audio {
+      width: 100%;
+      height: 36px;
+    }
+
+    .section {
+      margin-top: 10px;
+    }
+
+    .section-title {
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 5px;
+      color: #374151;
+    }
+
+    .definition {
+      font-size: 14px;
+      line-height: 1.45;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .example {
+      font-size: 13px;
+      line-height: 1.45;
+      color: #6b7280;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .empty {
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      text-align: center;
+      color: #6b7280;
+    }
+
+    .loading {
+      padding: 40px;
+      text-align: center;
+      color: #6b7280;
+    }
+
+    @media (max-width: 800px) {
+      .app {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        max-height: 280px;
+      }
+
+      .topbar {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>Categories</h1>
+      <div id="categoryList"></div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <input id="searchInput" placeholder="Search word..." />
+
+        <select id="levelFilter">
+          <option value="all">All levels</option>
+          <option value="A1">A1</option>
+          <option value="A2">A2</option>
+          <option value="B1">B1</option>
+          <option value="B2">B2</option>
+          <option value="C1">C1</option>
+          <option value="C2">C2</option>
+        </select>
+
+        <select id="sortSelect">
+          <option value="az">Sort A-Z</option>
+          <option value="za">Sort Z-A</option>
+          <option value="level">Sort by level</option>
+        </select>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <strong id="totalWords">0</strong>
+          <span>Total in category</span>
+        </div>
+
+        <div class="stat-card">
+          <strong id="visibleWords">0</strong>
+          <span>Visible words</span>
+        </div>
+
+        <div class="stat-card">
+          <strong id="currentCategory">-</strong>
+          <span>Current category</span>
+        </div>
+      </div>
+
+      <div id="content" class="loading">Loading...</div>
+    </main>
+  </div>
+
+  <script>
+    const CATEGORIES = [
+      "uncategorized",
+      "daily",
+      "people",
+      "family",
+      "home",
+      "food",
+      "travel",
+      "transport",
+      "education",
+      "work",
+      "business",
+      "technology",
+      "science",
+      "nature",
+      "environment",
+      "health",
+      "sports",
+      "culture",
+      "society",
+    ];
+
+    const LEVEL_ORDER = {
+      A1: 1,
+      A2: 2,
+      B1: 3,
+      B2: 4,
+      C1: 5,
+      C2: 6,
+    };
+
+    const state = {
+      currentCategory: "daily",
+      categories: {},
+      currentWords: [],
+      filteredWords: [],
+    };
+
+    const categoryListEl = document.getElementById("categoryList");
+    const contentEl = document.getElementById("content");
+    const searchInputEl = document.getElementById("searchInput");
+    const levelFilterEl = document.getElementById("levelFilter");
+    const sortSelectEl = document.getElementById("sortSelect");
+
+    const totalWordsEl = document.getElementById("totalWords");
+    const visibleWordsEl = document.getElementById("visibleWords");
+    const currentCategoryEl = document.getElementById("currentCategory");
+
+    function titleCase(value) {
+      return String(value || "")
+        .split("-")
+        .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+        .join(" ");
+    }
+
+    async function fetchJson(url, fallback = []) {
+      try {
+        const res = await fetch(url);
+
+        if (!res.ok) {
+          return fallback;
+        }
+
+        return await res.json();
+      } catch {
+        return fallback;
+      }
+    }
+
+    function getWordText(item) {
+      return String(item?.word || "").trim();
+    }
+
+    function getLevel(item) {
+      return String(item?.level || "A1").toUpperCase();
+    }
+
+    function getCategory(item) {
+      return String(item?.category || "uncategorized").toLowerCase();
+    }
+
+    function findAudioUrl(item) {
+      if (!item || typeof item !== "object") return "";
+
+      const directKeys = [
+        "mp3",
+        "audio",
+        "audio_url",
+        "audioUrl",
+        "uk_mp3",
+        "us_mp3",
+        "ukAudio",
+        "usAudio",
+      ];
+
+      for (const key of directKeys) {
+        if (typeof item[key] === "string" && item[key].trim()) {
+          return item[key].trim();
+        }
+      }
+
+      if (item.uk && typeof item.uk === "object") {
+        if (typeof item.uk.mp3 === "string") return item.uk.mp3;
+        if (typeof item.uk.audio === "string") return item.uk.audio;
+      }
+
+      if (item.us && typeof item.us === "object") {
+        if (typeof item.us.mp3 === "string") return item.us.mp3;
+        if (typeof item.us.audio === "string") return item.us.audio;
+      }
+
+      if (Array.isArray(item.phonetics)) {
+        const found = item.phonetics.find((p) => p.audio || p.mp3);
+        if (found) return found.audio || found.mp3;
+      }
+
+      return "";
+    }
+
+    function getDefinitions(item) {
+      if (!Array.isArray(item?.senses)) return [];
+
+      return item.senses
+        .map((sense) => sense?.definition)
+        .filter(Boolean)
+        .slice(0, 3);
+    }
+
+    function getExamples(item) {
+      if (!Array.isArray(item?.senses)) return [];
+
+      return item.senses
+        .flatMap((sense) => Array.isArray(sense.examples) ? sense.examples : [])
+        .map((example) => {
+          if (typeof example === "string") return example;
+          return example?.x || example?.text || "";
+        })
+        .filter(Boolean)
+        .slice(0, 3);
+    }
+
+    function renderCategories() {
+      categoryListEl.innerHTML = "";
+
+      for (const category of CATEGORIES) {
+        const count = state.categories[category]?.length || 0;
+
+        const button = document.createElement("button");
+        button.className = "category-btn";
+        if (category === state.currentCategory) {
+          button.classList.add("active");
+        }
+
+        button.innerHTML = `
+          <span>${titleCase(category)}</span>
+          <span class="count">${count}</span>
+        `;
+
+        button.addEventListener("click", () => {
+          state.currentCategory = category;
+          state.currentWords = state.categories[category] || [];
+          renderCategories();
+          applyFilters();
+        });
+
+        categoryListEl.appendChild(button);
+      }
+    }
+
+    function applyFilters() {
+      const keyword = searchInputEl.value.trim().toLowerCase();
+      const level = levelFilterEl.value;
+      const sort = sortSelectEl.value;
+
+      let words = [...state.currentWords];
+
+      if (keyword) {
+        words = words.filter((item) => {
+          return getWordText(item).toLowerCase().includes(keyword);
+        });
+      }
+
+      if (level !== "all") {
+        words = words.filter((item) => getLevel(item) === level);
+      }
+
+      if (sort === "az") {
+        words.sort((a, b) => getWordText(a).localeCompare(getWordText(b)));
+      }
+
+      if (sort === "za") {
+        words.sort((a, b) => getWordText(b).localeCompare(getWordText(a)));
+      }
+
+      if (sort === "level") {
+        words.sort((a, b) => {
+          return (LEVEL_ORDER[getLevel(a)] || 99) - (LEVEL_ORDER[getLevel(b)] || 99);
+        });
+      }
+
+      state.filteredWords = words;
+      renderWords();
+    }
+
+    function renderWords() {
+      totalWordsEl.textContent = state.currentWords.length;
+      visibleWordsEl.textContent = state.filteredWords.length;
+      currentCategoryEl.textContent = titleCase(state.currentCategory);
+
+      if (state.filteredWords.length === 0) {
+        contentEl.className = "empty";
+        contentEl.innerHTML = "Không có từ nào phù hợp.";
+        return;
+      }
+
+      contentEl.className = "word-grid";
+      contentEl.innerHTML = state.filteredWords
+        .map((item) => {
+          const word = getWordText(item);
+          const level = getLevel(item);
+          const category = getCategory(item);
+          const pos = item.pos || item.partOfSpeech || "";
+          const audioUrl = findAudioUrl(item);
+          const definitions = getDefinitions(item);
+          const examples = getExamples(item);
+
+          return `
+            <article class="word-card">
+              <div class="word-head">
+                <div class="word">${escapeHtml(word)}</div>
+                <div class="badges">
+                  <span class="badge level">${escapeHtml(level)}</span>
+                  <span class="badge category">${escapeHtml(category)}</span>
+                </div>
+              </div>
+
+              ${pos ? `<div class="pos">${escapeHtml(pos)}</div>` : ""}
+
+              ${
+                audioUrl
+                  ? `
+                    <div class="audio-row">
+                      <audio controls src="${escapeAttribute(audioUrl)}"></audio>
+                    </div>
+                  `
+                  : ""
+              }
+
+              ${
+                definitions.length
+                  ? `
+                    <div class="section">
+                      <div class="section-title">Definition</div>
+                      ${definitions.map((d) => `<div class="definition">${escapeHtml(d)}</div>`).join("")}
+                    </div>
+                  `
+                  : ""
+              }
+
+              ${
+                examples.length
+                  ? `
+                    <div class="section">
+                      <div class="section-title">Examples</div>
+                      ${examples.map((e) => `<div class="example">"${escapeHtml(e)}"</div>`).join("")}
+                    </div>
+                  `
+                  : ""
+              }
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    function escapeHtml(value) {
+      return String(value || "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function escapeAttribute(value) {
+      return escapeHtml(value);
+    }
+
+    async function init() {
+      contentEl.className = "loading";
+      contentEl.textContent = "Loading categories...";
+
+      for (const category of CATEGORIES) {
+        const url = `output/categories/${category}.json`;
+        const items = await fetchJson(url, []);
+        state.categories[category] = Array.isArray(items) ? items : [];
+      }
+
+      state.currentWords = state.categories[state.currentCategory] || [];
+
+      renderCategories();
+      applyFilters();
+    }
+
+    searchInputEl.addEventListener("input", applyFilters);
+    levelFilterEl.addEventListener("change", applyFilters);
+    sortSelectEl.addEventListener("change", applyFilters);
+
+    init();
+  </script>
+</body>
+</html>

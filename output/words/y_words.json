@@ -1,0 +1,18 @@
+[
+  {"word":"yard","level":"A2","category":"home"},
+  {"word":"yeah","level":"A1","category":"daily"},
+  {"word":"year","level":"A1","category":"daily"},
+  {"word":"yell","level":"B1","category":"daily"},
+  {"word":"yellow","level":"A1","category":"daily"},
+  {"word":"yes","level":"A1","category":"daily"},
+  {"word":"yesterday","level":"A1","category":"daily"},
+  {"word":"yet","level":"A2","category":"uncategorized"},
+  {"word":"yield","level":"B2","category":"science"},
+  {"word":"you","level":"A1","category":"uncategorized"},
+  {"word":"young","level":"A1","category":"people"},
+  {"word":"youngster","level":"B2","category":"people"},
+  {"word":"your","level":"A1","category":"uncategorized"},
+  {"word":"yours","level":"A2","category":"uncategorized"},
+  {"word":"yourself","level":"A1","category":"uncategorized"},
+  {"word":"youth","level":"B1","category":"people"}
+]
